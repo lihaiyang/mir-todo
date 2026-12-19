@@ -1,0 +1,30 @@
+{
+  "id": "mir-todo",
+  "name": "Todo",
+  "version": "0.1.0",
+  "description": "个人待办清单插件：~/.mir/mir-todo/todos.json 存待办，每天定时投递待办摘要给 Mirai（今日到期 / 逾期），只读对齐 MIR 任务账本，提供 4 个 MCP 工具（新增/列出/完成/删除）与轻量侧栏面板。",
+  "author": "MIR Community",
+  "main": "main.js",
+  "mainMain": "main-main.js",
+  "engines": {
+    "mir": ">=0.3.33"
+  },
+  "mcpServers": {
+    "todo": {
+      "command": "node",
+      "args": [
+        "${pluginDir}/mcp-server.js"
+      ],
+      "env": {
+        "MIR_TODO_DATA_DIR": "${pluginDataDir}"
+      },
+      "enabled": true
+    }
+  },
+  "skills": [
+    "skills/todo"
+  ],
+  "rules": [
+    "rules/AGENTS.md"
+  ]
+}

@@ -1,0 +1,242 @@
+.mt-root {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  min-width: 0;
+  min-height: 0;
+  background: var(--bg-primary, #101012);
+  color: var(--text-primary, #f9fafb);
+  font-family: var(--font-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif);
+  font-size: var(--text-sm, 13px);
+}
+
+/* ---------------------------------------------------------------- top bar */
+
+.mt-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 10px 6px;
+  flex-shrink: 0;
+}
+
+.mt-field {
+  height: 24px;
+  padding: 0 7px;
+  border: 1px solid var(--border-color, rgba(255, 255, 255, 0.12));
+  border-radius: var(--radius-sm, 5px);
+  background: var(--bg-secondary, #17171a);
+  color: var(--text-primary, #f9fafb);
+  font-size: var(--text-sm, 13px);
+  font-family: inherit;
+  outline: none;
+  min-width: 0;
+}
+
+.mt-field:focus {
+  border-color: var(--accent, #5686fe);
+}
+
+.mt-field:disabled {
+  opacity: 0.45;
+}
+
+.mt-add {
+  flex: 1 1 auto;
+}
+
+.mt-date {
+  flex: 0 0 auto;
+  width: 118px;
+  color: var(--text-secondary, #a1a1aa);
+  font-size: var(--text-xs, 12px);
+}
+
+/* ---------------------------------------------------------------- align line */
+
+.mt-align {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 0 10px 6px;
+  font-size: var(--text-xs, 12px);
+  color: var(--text-secondary, #a1a1aa);
+  flex-shrink: 0;
+}
+
+.mt-align-text {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mt-spacer {
+  flex: 1 1 auto;
+}
+
+.mt-dim {
+  color: var(--text-tertiary, #6b7280);
+  font-size: var(--text-xs, 12px);
+  white-space: nowrap;
+}
+
+/* ---------------------------------------------------------------- list */
+
+.mt-body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 0 0 10px;
+}
+
+.mt-sec {
+  padding: 0 0 4px;
+}
+
+.mt-sec-head {
+  padding: 6px 10px 2px;
+  font-size: var(--text-xs, 12px);
+  color: var(--text-tertiary, #6b7280);
+  letter-spacing: 0.02em;
+}
+
+.mt-fold {
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: var(--text-tertiary, #6b7280);
+  font-size: var(--text-xs, 12px);
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.mt-fold:hover {
+  color: var(--text-secondary, #a1a1aa);
+}
+
+.mt-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 2px 10px;
+  line-height: 1.45;
+}
+
+.mt-row:hover {
+  background: var(--bg-hover, rgba(255, 255, 255, 0.05));
+}
+
+.mt-check {
+  flex: 0 0 auto;
+  width: 12px;
+  height: 12px;
+  margin: 0;
+  accent-color: var(--accent, #5686fe);
+  cursor: pointer;
+  transform: translateY(1px);
+}
+
+.mt-text {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  cursor: default;
+}
+
+.mt-due {
+  flex: 0 0 auto;
+  font-size: var(--text-xs, 12px);
+  color: var(--text-tertiary, #6b7280);
+  white-space: nowrap;
+}
+
+.mt-due-today {
+  color: var(--accent-strong, #7aaaff);
+}
+
+.mt-due-overdue {
+  color: #f87171;
+}
+
+.mt-del {
+  flex: 0 0 auto;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #f87171;
+  font-size: var(--text-xs, 12px);
+  font-family: inherit;
+  cursor: pointer;
+  opacity: 0;
+}
+
+.mt-row:hover .mt-del,
+.mt-del:focus {
+  opacity: 1;
+}
+
+.mt-row-done .mt-text {
+  color: var(--text-tertiary, #6b7280);
+  text-decoration: line-through;
+}
+
+.mt-empty {
+  padding: 2px 10px 4px;
+  color: var(--text-tertiary, #6b7280);
+  font-size: var(--text-xs, 12px);
+}
+
+/* ---------------------------------------------------------------- footer */
+
+.mt-foot {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px 8px;
+  border-top: 1px solid var(--border-color, rgba(255, 255, 255, 0.08));
+  font-size: var(--text-xs, 12px);
+  color: var(--text-secondary, #a1a1aa);
+  flex-shrink: 0;
+}
+
+.mt-opt {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.mt-opt input {
+  margin: 0;
+  accent-color: var(--accent, #5686fe);
+}
+
+.mt-time {
+  width: 86px;
+  font-size: var(--text-xs, 12px);
+}
+
+.mt-link {
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: var(--accent-strong, #7aaaff);
+  font-size: var(--text-xs, 12px);
+  font-family: inherit;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.mt-link:hover {
+  text-decoration: underline;
+}
+
+.mt-link:disabled {
+  color: var(--text-tertiary, #6b7280);
+  cursor: default;
+  text-decoration: none;
+}
